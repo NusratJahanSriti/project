@@ -1,0 +1,19 @@
+# Python & Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+*.env
+.env
+venv/
+myVenv/
+.env/
+.venv/
+ENV/
+env/
+media/
+staticfiles/
+.DS_Store
+.vscode/
+.idea/
+*.pyc
